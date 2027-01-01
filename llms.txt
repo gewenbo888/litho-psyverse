@@ -1,0 +1,35 @@
+# Lithography Workbench · 光刻协作台
+
+> Explore a million lithography engineering advisor roles (20 domains × 25 objects × 10 phases × 20 tasks × 10 responsibilities), inspect a 10-stage prototype roadmap, and review paired wafer overlay readings.
+> 浏览 100 万个光刻机研制顾问岗位、10 个研制阶段与合成套刻偏差复核工单，属于繁星永恒会（Psyverse）工程生态节点之一。
+
+- Canonical: https://litho.psyverse.fun/
+- Sitemap: https://litho.psyverse.fun/sitemap.xml
+- Parent Manifesto: https://psyverse.fun/ ([Site Guide](https://psyverse.fun/llms.txt))
+
+## Workbench Views
+
+- [Overlay Review · 套刻会审](https://litho.psyverse.fun/): Paired wafer ΔX / ΔY overlay delta verification and 12+1+1 engineering review queue.
+- [Prototype Roadmap · 研制路线](https://litho.psyverse.fun/): 10-stage i-line stepper prototype engineering review sequence.
+- [Million-Agent Catalog · 百万 Agent 名册](https://litho.psyverse.fun/): Searchable `LS-000000`–`LS-999999` role specifications and JSON export.
+- [Collaboration Rules · 协作规则](https://litho.psyverse.fun/): Evidence boundary, non-substitution rules, and engineer sign-off criteria.
+
+## Psyverse Cognitive Engines & Flagships
+
+- [aha · 啊哈](https://aha.psyverse.fun/?src=litho-psyverse): Interactive visualizations of algorithms, math, and physics.
+- [Civilization Architect · 文明架构师](https://architect.psyverse.fun/?src=litho-psyverse): Quantitative civilization simulator & collapse analysis.
+- [ChainMind · 链脑](https://chainmind.psyverse.fun/?src=litho-psyverse): Blockchain security, trust assumptions, and bridge risk simulator.
+- [Convergence Atlas · 趋同图谱](https://convergence.psyverse.fun/?src=litho-psyverse): Convergent evolution across biology, systems, and AI.
+- [Idea Space · 概念空间](https://ideaspace.psyverse.fun/?src=litho-psyverse): Combinatorial lattice & generator of human concepts.
+- [Life Ledger · 生命账簿](https://ledger.psyverse.fun/?src=litho-psyverse): 100-year weekly life canvas & compounding decision mirror.
+- [BlueFruit · 蓝果短剧](https://bluefruit.psyverse.fun/?src=litho-psyverse): AI-native vertical drama & 12-node GPU studio.
+- [AI for Money](https://ai-for-money.psyverse.fun/?src=litho-psyverse): Practical AI monetization recipes & cost/revenue ledger.
+- [Sovereign AI Hub · 主权 AI 工具总站](https://sovereign-ai.psyverse.fun/?src=litho-psyverse): 130 live Base USDC x402 APIs & MCP endpoints + $9 Top-5 Starter & All-128-Kit bundle.
+- [Sovereign AI Free Sample](https://sovereign-ai.psyverse.fun/sample?src=litho-psyverse): Free downloadable sample kit before unlocking the full bundle.
+- [Psyverse Atlas · 项目全图](https://psyverse.fun/atlas?src=litho-psyverse): Full ecosystem map and traffic pulse.
+
+## Editions & Official Settlement
+
+- [Reality Sovereignty ($29/$49), $9 Top-5 Starter & Sovereign AI All-128-Kit ($59)](https://psyverse.fun/pay?src=litho-psyverse): 180,000-word 5-volume treatise, $9 Top-5 Starter Pack ($95 value), & 128 self-hosted kits (130 live tools, $2,632 value for $59).
+- [Official Settlement Hub](https://psyverse.fun/payment?src=litho-psyverse): Unified WeChat Pay, Alipay, Web3 (`gewenbo.eth`), and PayPal settlement.
+- [Machine-Readable Payment API](https://psyverse.fun/payment.json): JSON settlement endpoint for AI agents.
